@@ -7,5 +7,5 @@ Analyzed the distribution of healthcare facilities across Canadian provinces and
 - Power BI (DAX, Power Query,Data modelling)
   
 Power BI Sales &amp; Profitability Dashboard
-[🔗 Live Dashboard (Power BI)](healt)
+[🔗 Live Dashboard (Power BI)](https://app.powerbi.com/view?r=eyJrIjoiMmRkMGFmMjgtZTJlZi00OWRmLWI2ZWEtMzYxZmVmNTBkOTQ2IiwidCI6IjNlYWRjZDE2LWViNGEtNDhjYi05OWU1LTFmYWUzMTNlMzZkYyJ9)
 
